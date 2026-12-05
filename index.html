@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memecoin Intelligence: registro de previsões</title>
+<style>
+/* Registro público (DEC-032): cada previsão aparece antes do desfecho; o desfecho entra 72 h depois.
+   Visual Obsidiana, fonte do sistema (nenhum terceiro contatado). Dados só de registro.json (lista permitida), sempre escapados. */
+:root{color-scheme:dark;--obs:#000;--graf:#16181b;--linha:#2c3036;--aco:#8d939c;--cromo:#e6e8eb;--carm:#ff4d5e;--ambar:#e89a1c;--ok:#2fbf71}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--obs);color:var(--cromo);font:16px/1.55 "Saira",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:0 auto}
+.topo{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--linha)}
+.marca{font-weight:700;font-variation-settings:"wdth" 120}
+.sec{color:var(--aco)}
+h1{font-weight:800;font-variation-settings:"wdth" 118;font-size:clamp(30px,4.2vw,48px);line-height:1.05;margin:0 0 12px;text-wrap:balance;max-width:22ch}
+h2{font-weight:700;font-variation-settings:"wdth" 112;font-size:24px;margin:0 0 12px}
+p{max-width:68ch;margin:0 0 12px}
+.nota{font-size:13px;color:var(--aco)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-weight:600;font-size:13px;color:var(--aco);text-align:left;padding:6px 10px 8px;border-bottom:1px solid var(--linha)}
+td{padding:8px 10px;border-bottom:1px solid #15171a;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.end{font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow-wrap:anywhere;color:var(--aco)}
+.critico{color:var(--carm);font-weight:600}.alto{color:var(--ambar);font-weight:600}.medio{color:var(--cromo)}.baixo{color:var(--aco)}
+.colapso_72h{color:var(--carm)}.sobreviveu_72h{color:var(--ok)}.indefinido,.aguardando{color:var(--aco)}
+.alt{background:var(--graf)}
+footer{border-top:1px solid var(--linha);color:var(--aco);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--linha)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--aco)}}
+</style>
+</head>
+<body>
+<header class="topo"><span class="marca">Memecoin Intelligence</span><span class="sec">Registro público de previsões · Solana</span></header>
+<section class="band"><div class="in">
+  <h1 id="titulo">Previsões registradas antes do desfecho</h1>
+  <p class="sec">Cada token que o scanner avalia entra aqui com o nível de risco e o preço da hora. 72 horas depois, o desfecho é marcado pela regra fixa abaixo. Os acertos e os erros ficam visíveis.</p>
+  <p class="nota" id="gerado"></p>
+</div></section>
+<section class="band alt"><div class="in">
+  <h2>Desfecho por nível de risco</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Nível</th><th class="n">Previsões</th><th class="n">Colapso</th><th class="n">Sobreviveu</th><th class="n">Indefinido</th><th class="n">Aguardando 72 h</th><th class="n">Taxa de colapso</th></tr></thead><tbody id="totais"></tbody></table></div>
+  <p class="nota">Taxa de colapso entre os desfechos definidos. Compare os níveis: o nível "baixo" é a base de comparação.</p>
+</div></section>
+<section class="band"><div class="in">
+  <h2>Todas as previsões</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Avaliado (UTC)</th><th>Token</th><th>Nível</th><th class="n">Nota</th><th class="n">Liquidez na hora</th><th>Desfecho em 72 h</th></tr></thead><tbody id="lista"></tbody></table></div>
+</div></section>
+<footer class="band"><div class="in">
+  <p id="aviso"></p>
+  <p>Regra do desfecho: <b>colapso</b> se o preço cair a 10% ou menos do preço na avaliação e a liquidez ficar abaixo de US$ 5 mil; <b>sobreviveu</b> se o preço ficar em 50% ou mais e a liquidez em US$ 20 mil ou mais; o resto é indefinido. É uma definição operacional, não prova de fraude.</p>
+  <p>O histórico deste repositório guarda cada versão publicada. Preços e liquidez vêm do DEX Screener.</p>
+</div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MINT=/^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
+const NIVEL={critico:"Crítico",alto:"Alto",medio:"Médio",baixo:"Baixo"};
+const DESF={colapso_72h:"Colapso",sobreviveu_72h:"Sobreviveu",indefinido:"Indefinido"};
+const num=(n,d=0)=>n==null||isNaN(n)?"—":Number(n).toLocaleString("pt-BR",{maximumFractionDigits:d});
+const cls=s=>/^[a-z_0-9]+$/.test(s||"")?s:"";
+const quando=iso=>{const d=new Date(iso);return isNaN(d)?"—":d.toISOString().slice(0,16).replace("T"," ")};
+fetch("registro.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(R=>{
+  $("gerado").textContent=`Atualizado em ${quando(R.gerado_utc)} UTC. A página é atualizada no máximo a cada 6 horas.`;
+  $("aviso").textContent=R.aviso||"";
+  const P=Array.isArray(R.previsoes)?R.previsoes:[];
+  $("titulo").textContent=`${P.length} previsões registradas antes do desfecho`;
+  const ordem=["critico","alto","medio","baixo"];const T=R.totais||{};
+  $("totais").innerHTML=ordem.filter(n=>T[n]).map(n=>{const t=T[n],def=(t.colapso_72h||0)+(t.sobreviveu_72h||0)+(t.indefinido||0);
+    return`<tr><td class="${n}">${esc(NIVEL[n])}</td><td class="n">${num(t.previsoes)}</td><td class="n">${num(t.colapso_72h)}</td><td class="n">${num(t.sobreviveu_72h)}</td><td class="n">${num(t.indefinido)}</td><td class="n">${num(t.aguardando)}</td><td class="n">${def?num(100*(t.colapso_72h||0)/def)+"%":"—"}</td></tr>`}).join("")||`<tr><td colspan="7" class="sec">Ainda sem previsões.</td></tr>`;
+  $("lista").innerHTML=P.map(p=>{const m=MINT.test(p.mint||"")?p.mint:"";const d=p.desfecho||"aguardando";
+    return`<tr><td class="n" style="text-align:left">${esc(quando(p.avaliado_utc))}</td>
+      <td>${m?`<a href="https://dexscreener.com/solana/${m}" rel="noopener" target="_blank">${esc(p.simbolo||"sem símbolo")}</a><br><span class="end">${m}</span>`:esc(p.simbolo)}</td>
+      <td class="${cls(p.nivel)}">${esc(NIVEL[p.nivel]||p.nivel)}</td><td class="n">${num(p.score)}</td><td class="n">US$ ${num(p.liq_usd)}</td>
+      <td class="${cls(d)}">${esc(DESF[d]||"Aguardando")}${p.desfecho_utc?`<br><span class="nota">${esc(quando(p.desfecho_utc))}</span>`:""}</td></tr>`}).join("")||`<tr><td colspan="6" class="sec">Ainda sem previsões.</td></tr>`;
+}).catch(e=>{$("gerado").textContent="Não foi possível ler o registro ("+e.message+").";});
+}
+</script>
+</body>
+</html>

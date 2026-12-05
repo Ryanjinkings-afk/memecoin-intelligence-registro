@@ -1,0 +1,67 @@
+{
+ "versao": 1,
+ "gerado_utc": "2026-12-05T19:40:10Z",
+ "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
+ "regra": {
+  "espera_h": 72,
+  "colapso": [
+   0.1,
+   5000
+  ],
+  "sobreviveu": [
+   0.5,
+   20000
+  ]
+ },
+ "totais": {
+  "alto": {
+   "previsoes": 2,
+   "colapso_72h": 0,
+   "sobreviveu_72h": 0,
+   "indefinido": 0,
+   "aguardando": 2
+  },
+  "medio": {
+   "previsoes": 1,
+   "colapso_72h": 0,
+   "sobreviveu_72h": 0,
+   "indefinido": 0,
+   "aguardando": 1
+  }
+ },
+ "previsoes": [
+  {
+   "avaliado_utc": "2026-12-05T19:40:07Z",
+   "simbolo": "QESUS",
+   "mint": "4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump",
+   "nivel": "alto",
+   "score": 45.8,
+   "preco_sol": 7.067e-06,
+   "liq_usd": 39750.88,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-05T19:30:08Z",
+   "simbolo": "HERMANO",
+   "mint": "DmdW2ATmvFBbbvcC22SBCxL6L6BEvAwARUGy7r4ypump",
+   "nivel": "alto",
+   "score": 54.1,
+   "preco_sol": 2.571e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-05T19:30:06Z",
+   "simbolo": "A=NUS",
+   "mint": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+   "nivel": "medio",
+   "score": 36.9,
+   "preco_sol": 5.594e-06,
+   "liq_usd": 35050.48,
+   "desfecho": null,
+   "desfecho_utc": null
+  }
+ ]
+}
