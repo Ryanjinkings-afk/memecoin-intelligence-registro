@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-10T01:56:10Z",
+ "gerado_utc": "2026-12-10T02:09:27Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -14,19 +14,19 @@
   ]
  },
  "totais": {
+  "baixo": {
+   "previsoes": 53,
+   "colapso_72h": 7,
+   "sobreviveu_72h": 0,
+   "indefinido": 3,
+   "aguardando": 43
+  },
   "alto": {
    "previsoes": 247,
    "colapso_72h": 27,
    "sobreviveu_72h": 0,
    "indefinido": 24,
    "aguardando": 196
-  },
-  "baixo": {
-   "previsoes": 52,
-   "colapso_72h": 7,
-   "sobreviveu_72h": 0,
-   "indefinido": 3,
-   "aguardando": 42
   },
   "critico": {
    "previsoes": 35,
@@ -44,6 +44,17 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-10T02:05:14Z",
+   "simbolo": "lil",
+   "mint": "AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump",
+   "nivel": "baixo",
+   "score": 21.2,
+   "preco_sol": 0.005425,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-10T01:45:10Z",
    "simbolo": "401K",
