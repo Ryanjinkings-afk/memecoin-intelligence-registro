@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-09T04:48:28Z",
+ "gerado_utc": "2026-12-10T01:56:10Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -15,35 +15,750 @@
  },
  "totais": {
   "alto": {
-   "previsoes": 201,
-   "colapso_72h": 9,
+   "previsoes": 247,
+   "colapso_72h": 27,
    "sobreviveu_72h": 0,
-   "indefinido": 6,
-   "aguardando": 186
+   "indefinido": 24,
+   "aguardando": 196
   },
   "baixo": {
-   "previsoes": 43,
-   "colapso_72h": 2,
+   "previsoes": 52,
+   "colapso_72h": 7,
    "sobreviveu_72h": 0,
-   "indefinido": 0,
-   "aguardando": 41
+   "indefinido": 3,
+   "aguardando": 42
   },
   "critico": {
-   "previsoes": 27,
-   "colapso_72h": 0,
+   "previsoes": 35,
+   "colapso_72h": 3,
    "sobreviveu_72h": 0,
-   "indefinido": 1,
-   "aguardando": 26
+   "indefinido": 2,
+   "aguardando": 30
   },
   "medio": {
-   "previsoes": 39,
-   "colapso_72h": 2,
+   "previsoes": 41,
+   "colapso_72h": 9,
    "sobreviveu_72h": 0,
-   "indefinido": 0,
-   "aguardando": 37
+   "indefinido": 4,
+   "aguardando": 28
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-10T01:45:10Z",
+   "simbolo": "401K",
+   "mint": "6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump",
+   "nivel": "alto",
+   "score": 60.6,
+   "preco_sol": 2.034e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T01:20:08Z",
+   "simbolo": "primes",
+   "mint": "5Woxx3ynSbdxjhudem9tssuQLR6Yu6DMrFTj6JSupump",
+   "nivel": "alto",
+   "score": 44.9,
+   "preco_sol": 2.906e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:55:15Z",
+   "simbolo": "SHRINCS",
+   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+   "nivel": "baixo",
+   "score": 10.1,
+   "preco_sol": 2.362e-10,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:30:08Z",
+   "simbolo": "SHRINCS",
+   "mint": "Ri2UgW7RHtqx1UAuUU6CujUvto2b5KuJwFg4dhbpump",
+   "nivel": "alto",
+   "score": 59.2,
+   "preco_sol": 1.659e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:15:19Z",
+   "simbolo": "AUCTOR",
+   "mint": "3QwamwHicJGzzzsUpCShX2BMpKezscVc9g7SCUMzpump",
+   "nivel": "alto",
+   "score": 53.1,
+   "preco_sol": 9.228e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:15:14Z",
+   "simbolo": "KIMERA",
+   "mint": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+   "nivel": "alto",
+   "score": 45.6,
+   "preco_sol": 2.381e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:15:08Z",
+   "simbolo": "SPRTN",
+   "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+   "nivel": "critico",
+   "score": 83.3,
+   "preco_sol": 3.621e-06,
+   "liq_usd": 31073.09,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:10:08Z",
+   "simbolo": "BABYDOGE",
+   "mint": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+   "nivel": "alto",
+   "score": 66.6,
+   "preco_sol": 2.469e-07,
+   "liq_usd": 7225.7,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-10T00:05:08Z",
+   "simbolo": "moin",
+   "mint": "28f5iZ2saL6HhREWdDfBGe3VvLWH4GuAiXE9Z6pipump",
+   "nivel": "alto",
+   "score": 67.5,
+   "preco_sol": 7.885e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:55:13Z",
+   "simbolo": "XWAP",
+   "mint": "EnP6XB4NCv9AFoGzBSE1kSE5yyzFP8GH7zsJg2B8pump",
+   "nivel": "alto",
+   "score": 67.2,
+   "preco_sol": 1.552e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:45:08Z",
+   "simbolo": "BTC",
+   "mint": "28exj2e3WN9pnbLNj4Dyd1SJqaDz5j8QtY4XuCeopump",
+   "nivel": "alto",
+   "score": 59.5,
+   "preco_sol": 5.967e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:25:37Z",
+   "simbolo": "$1",
+   "mint": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+   "nivel": "critico",
+   "score": 90.0,
+   "preco_sol": 1.012e-06,
+   "liq_usd": 16633.0,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:10:12Z",
+   "simbolo": "SPATE",
+   "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+   "nivel": "alto",
+   "score": 46.5,
+   "preco_sol": 2.414e-07,
+   "liq_usd": 7123.49,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:05:09Z",
+   "simbolo": "PROGENY",
+   "mint": "9Vj8HWE3aWM8ZiXt1BzK8TLa5K2grPgu3uqCFcWjpump",
+   "nivel": "alto",
+   "score": 63.5,
+   "preco_sol": 1.514e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:00:50Z",
+   "simbolo": "NRLS",
+   "mint": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+   "nivel": "alto",
+   "score": 63.9,
+   "preco_sol": 2.155e-07,
+   "liq_usd": 7599.05,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T23:00:35Z",
+   "simbolo": "Charlie",
+   "mint": "8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump",
+   "nivel": "alto",
+   "score": 64.2,
+   "preco_sol": 3.274e-07,
+   "liq_usd": 8467.21,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:55:11Z",
+   "simbolo": "ALT",
+   "mint": "EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump",
+   "nivel": "alto",
+   "score": 57.2,
+   "preco_sol": 2.339e-07,
+   "liq_usd": 7470.87,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:50:12Z",
+   "simbolo": "NLS",
+   "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump",
+   "nivel": "alto",
+   "score": 57.0,
+   "preco_sol": 8.146e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:50:08Z",
+   "simbolo": "FOLDS",
+   "mint": "4uffySf62hY8EBUnw2hca4i1ShUGmamkhQSU6Pipump",
+   "nivel": "alto",
+   "score": 43.5,
+   "preco_sol": 2.905e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:35:08Z",
+   "simbolo": "ELONMOTES",
+   "mint": "7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump",
+   "nivel": "baixo",
+   "score": 17.8,
+   "preco_sol": 8.45e-08,
+   "liq_usd": 7827.57,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:30:08Z",
+   "simbolo": "CAT",
+   "mint": "3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump",
+   "nivel": "alto",
+   "score": 64.3,
+   "preco_sol": 1.293e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:25:40Z",
+   "simbolo": "REAP",
+   "mint": "6CCjMfTiireR5uVpTEqJK2zGxaEyARgmRKz1JwRzpump",
+   "nivel": "alto",
+   "score": 58.4,
+   "preco_sol": 1.048e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:15:11Z",
+   "simbolo": "Gaberil",
+   "mint": "2Rp9719D8MLMYXVkNYkj8gJxZGra1H9uXzP1UooLpump",
+   "nivel": "baixo",
+   "score": 9.1,
+   "preco_sol": 1.003e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:05:11Z",
+   "simbolo": "FOMOBALL",
+   "mint": "3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump",
+   "nivel": "critico",
+   "score": 88.1,
+   "preco_sol": 6.191e-08,
+   "liq_usd": 3334.37,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:05:07Z",
+   "simbolo": "Huang",
+   "mint": "7ajLNzgegePf61bdckfg6QHVaTrUJ67SxYvrQp91pump",
+   "nivel": "alto",
+   "score": 74.1,
+   "preco_sol": 3.61e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:00:23Z",
+   "simbolo": "CALLPOT",
+   "mint": "3LiHUVv9pf1HTiC3XD4szSBFFxhhXWaHrjfQp53ipump",
+   "nivel": "alto",
+   "score": 58.3,
+   "preco_sol": 1.015e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T22:00:19Z",
+   "simbolo": "CloutFlare",
+   "mint": "3Trt4RXgMsEgYUApfXBnTAcuGfcScAWcBkhXHYoipump",
+   "nivel": "alto",
+   "score": 65.1,
+   "preco_sol": 2.079e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:55:08Z",
+   "simbolo": "TABBY",
+   "mint": "3a3EctgDaPRKtto7f8J2FpxbJou6hj87UkqAR2NKpump",
+   "nivel": "alto",
+   "score": 61.7,
+   "preco_sol": 1.005e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:50:09Z",
+   "simbolo": "HOLD",
+   "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+   "nivel": "alto",
+   "score": 49.1,
+   "preco_sol": 9.579e-06,
+   "liq_usd": 85363.02,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:40:08Z",
+   "simbolo": "TOGI",
+   "mint": "6kj2UaVjmyKAiGMg8wjHTMxrweMhz3GfAqTUmANgpump",
+   "nivel": "baixo",
+   "score": 13.4,
+   "preco_sol": 6.751e-07,
+   "liq_usd": 13176.23,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:30:08Z",
+   "simbolo": "ATOMS",
+   "mint": "F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWuihKDspump",
+   "nivel": "baixo",
+   "score": 3.0,
+   "preco_sol": 6.475e-10,
+   "liq_usd": 13967.88,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:25:13Z",
+   "simbolo": "KKK",
+   "mint": "DxmGwrbKeeeJvDxR3iKDBXeupRzNKMJkuvmvNE5npump",
+   "nivel": "baixo",
+   "score": 6.6,
+   "preco_sol": 4.455e-08,
+   "liq_usd": 2532.43,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:20:14Z",
+   "simbolo": "PATRON",
+   "mint": "8QGHNJjtaSEuuZnpbAdTwU1aFV9CjfJDESTu18LFpump",
+   "nivel": "alto",
+   "score": 59.0,
+   "preco_sol": 9.752e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:15:23Z",
+   "simbolo": "QNTS",
+   "mint": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+   "nivel": "baixo",
+   "score": 9.1,
+   "preco_sol": 4.108e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:11:06Z",
+   "simbolo": "SCOPE",
+   "mint": "4PDTNapHGtoD7V6SbTK8pQpL2g6p8BoFKoGcZA6Ypump",
+   "nivel": "alto",
+   "score": 61.0,
+   "preco_sol": 9.787e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:11:02Z",
+   "simbolo": "EXPERIMENT",
+   "mint": "JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump",
+   "nivel": "critico",
+   "score": 87.5,
+   "preco_sol": 4.108e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:10:58Z",
+   "simbolo": "NT",
+   "mint": "7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump",
+   "nivel": "alto",
+   "score": 64.0,
+   "preco_sol": 4.108e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T21:10:53Z",
+   "simbolo": "TSE",
+   "mint": "2NR1QyU8QBuW6C8cdady7MZEiNkwDRh28A2nsCHFpump",
+   "nivel": "alto",
+   "score": 41.6,
+   "preco_sol": 2.935e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T19:40:08Z",
+   "simbolo": "cashcow",
+   "mint": "BCY7pwqYV3fqBRw7coiAUuWKWz81nFzsGAtKaDoPpump",
+   "nivel": "medio",
+   "score": 46.4,
+   "preco_sol": 1.482e-05,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T19:35:08Z",
+   "simbolo": "MERKLE",
+   "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump",
+   "nivel": "alto",
+   "score": 62.9,
+   "preco_sol": 3.655e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T19:20:08Z",
+   "simbolo": "Mittens",
+   "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump",
+   "nivel": "alto",
+   "score": 65.9,
+   "preco_sol": 5.385e-07,
+   "liq_usd": 11075.18,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T18:30:11Z",
+   "simbolo": "401K",
+   "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+   "nivel": "alto",
+   "score": 64.8,
+   "preco_sol": 9.651e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T18:30:07Z",
+   "simbolo": "MATH",
+   "mint": "9KbMDzWmzHfFNhBfB1k9AzeXb3AK2pdmUd1qHNnmpump",
+   "nivel": "alto",
+   "score": 65.4,
+   "preco_sol": 1.315e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T18:25:08Z",
+   "simbolo": "SHED",
+   "mint": "GXFwx6cv6hyLabR4RxY5QdW5VK8NbGMQRdznYthVpump",
+   "nivel": "alto",
+   "score": 72.7,
+   "preco_sol": 1.586e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T17:55:15Z",
+   "simbolo": "SAH",
+   "mint": "4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump",
+   "nivel": "critico",
+   "score": 89.6,
+   "preco_sol": 1.077e-06,
+   "liq_usd": 17220.93,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T17:50:24Z",
+   "simbolo": "KOTAKO",
+   "mint": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+   "nivel": "medio",
+   "score": 42.4,
+   "preco_sol": 2.356e-07,
+   "liq_usd": 6981.47,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T17:15:28Z",
+   "simbolo": "DOG",
+   "mint": "3xUG9ZzvYLeE9QAxs7tvmEnyCKG8CFh2fQNEuFgEpump",
+   "nivel": "alto",
+   "score": 60.9,
+   "preco_sol": 8.73e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T17:10:27Z",
+   "simbolo": "QLOCK",
+   "mint": "49FqBM451aV2oAozpcyyUSJguTbZLey21suzZgp3pump",
+   "nivel": "alto",
+   "score": 55.9,
+   "preco_sol": 1.041e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T17:00:27Z",
+   "simbolo": "401K",
+   "mint": "7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump",
+   "nivel": "critico",
+   "score": 80.0,
+   "preco_sol": 2.19e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T15:55:08Z",
+   "simbolo": "KLTH",
+   "mint": "3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump",
+   "nivel": "alto",
+   "score": 57.4,
+   "preco_sol": 2.137e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T15:10:25Z",
+   "simbolo": "401P",
+   "mint": "4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump",
+   "nivel": "alto",
+   "score": 60.8,
+   "preco_sol": 2.113e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T15:05:08Z",
+   "simbolo": "Union",
+   "mint": "BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump",
+   "nivel": "alto",
+   "score": 57.2,
+   "preco_sol": 1.293e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T14:50:09Z",
+   "simbolo": "Minis",
+   "mint": "5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump",
+   "nivel": "baixo",
+   "score": 22.4,
+   "preco_sol": 5.33e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T14:40:08Z",
+   "simbolo": "YUZU",
+   "mint": "J3XkUfhpo2e6geMffWyF3uXmhb3zxiwb2ZJsidsipump",
+   "nivel": "alto",
+   "score": 77.0,
+   "preco_sol": 1.539e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T14:30:07Z",
+   "simbolo": "one",
+   "mint": "5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump",
+   "nivel": "critico",
+   "score": 87.8,
+   "preco_sol": 8.614e-07,
+   "liq_usd": 14421.28,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T14:10:07Z",
+   "simbolo": "TOPBLAST",
+   "mint": "FGC8dSUNagjX2YuiTCDByZHyXcqGkbtXeFscbP6Zpump",
+   "nivel": "alto",
+   "score": 60.1,
+   "preco_sol": 4.525e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T13:55:12Z",
+   "simbolo": "Engrave",
+   "mint": "5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump",
+   "nivel": "baixo",
+   "score": 6.8,
+   "preco_sol": 6.038e-10,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T13:55:07Z",
+   "simbolo": "Karabaş",
+   "mint": "6u9uR1S267GmDehzdBqvtwv773JBbg88XbrBah95pump",
+   "nivel": "alto",
+   "score": 65.8,
+   "preco_sol": 8.674e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T13:25:31Z",
+   "simbolo": "dog",
+   "mint": "9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump",
+   "nivel": "alto",
+   "score": 55.6,
+   "preco_sol": 2.584e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T12:30:29Z",
+   "simbolo": "ratoshi",
+   "mint": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+   "nivel": "alto",
+   "score": 63.0,
+   "preco_sol": 7.432e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T12:05:10Z",
+   "simbolo": "UPDOG",
+   "mint": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+   "nivel": "critico",
+   "score": 88.4,
+   "preco_sol": 7.385e-07,
+   "liq_usd": 13510.94,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T10:45:10Z",
+   "simbolo": "BUDDY",
+   "mint": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+   "nivel": "alto",
+   "score": 62.8,
+   "preco_sol": 1.594e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T10:40:08Z",
+   "simbolo": "Ping",
+   "mint": "BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump",
+   "nivel": "alto",
+   "score": 67.4,
+   "preco_sol": 2.394e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T10:05:11Z",
+   "simbolo": "WINTER",
+   "mint": "BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump",
+   "nivel": "alto",
+   "score": 55.2,
+   "preco_sol": 1.143e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-09T04:53:17Z",
+   "simbolo": "Children",
+   "mint": "4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump",
+   "nivel": "alto",
+   "score": 65.2,
+   "preco_sol": 1.497e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-09T04:41:18Z",
    "simbolo": "Retail",
@@ -2021,8 +2736,8 @@
    "score": 37.9,
    "preco_sol": 5.579e-06,
    "liq_usd": 38416.0,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-07T00:35:08Z",
@@ -2054,8 +2769,8 @@
    "score": 57.5,
    "preco_sol": 5.053e-07,
    "liq_usd": 10996.1,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T23:55:07Z",
@@ -2065,8 +2780,8 @@
    "score": 86.5,
    "preco_sol": 1.596e-06,
    "liq_usd": 20372.35,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T23:50:06Z",
@@ -2109,8 +2824,8 @@
    "score": 73.3,
    "preco_sol": 2.838e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T22:35:11Z",
@@ -2131,8 +2846,8 @@
    "score": 38.5,
    "preco_sol": 7.381e-06,
    "liq_usd": 44580.17,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T22:02:40Z",
@@ -2142,8 +2857,8 @@
    "score": 57.2,
    "preco_sol": 2.35e-07,
    "liq_usd": 6997.36,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T21:35:16Z",
@@ -2153,8 +2868,8 @@
    "score": 57.8,
    "preco_sol": 4.729e-07,
    "liq_usd": 10273.09,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T21:35:13Z",
@@ -2164,8 +2879,8 @@
    "score": 88.3,
    "preco_sol": 4.534e-07,
    "liq_usd": 11083.03,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T21:30:30Z",
@@ -2175,8 +2890,8 @@
    "score": 88.3,
    "preco_sol": 8.681e-08,
    "liq_usd": 3768.66,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T21:25:13Z",
@@ -2208,8 +2923,8 @@
    "score": 74.4,
    "preco_sol": 1.404e-07,
    "liq_usd": 5347.42,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T20:55:19Z",
@@ -2230,8 +2945,8 @@
    "score": 16.9,
    "preco_sol": 5.447e-07,
    "liq_usd": 12133.42,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T20:45:20Z",
@@ -2252,8 +2967,8 @@
    "score": 56.7,
    "preco_sol": 7.031e-07,
    "liq_usd": 12893.98,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T20:25:18Z",
@@ -2285,8 +3000,8 @@
    "score": 49.3,
    "preco_sol": 7.095e-06,
    "liq_usd": 44040.53,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T20:05:34Z",
@@ -2351,8 +3066,8 @@
    "score": 47.6,
    "preco_sol": 2.932e-07,
    "liq_usd": 7780.47,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T19:10:36Z",
@@ -2373,8 +3088,8 @@
    "score": 40.1,
    "preco_sol": 4.979e-07,
    "liq_usd": 10481.8,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T19:05:25Z",
@@ -2384,8 +3099,8 @@
    "score": 56.9,
    "preco_sol": 2.717e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T19:00:21Z",
@@ -2406,8 +3121,8 @@
    "score": 35.1,
    "preco_sol": 7.141e-07,
    "liq_usd": 13129.2,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T18:50:21Z",
@@ -2428,8 +3143,8 @@
    "score": 32.0,
    "preco_sol": 0.02023,
    "liq_usd": 16406.09,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T18:25:34Z",
@@ -2461,8 +3176,8 @@
    "score": 76.3,
    "preco_sol": 4.073e-07,
    "liq_usd": 10169.57,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T18:00:25Z",
@@ -2505,8 +3220,8 @@
    "score": 41.9,
    "preco_sol": 4.437e-06,
    "liq_usd": 34590.11,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T17:35:11Z",
@@ -2516,8 +3231,8 @@
    "score": 34.8,
    "preco_sol": 2.303e-06,
    "liq_usd": 24089.52,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T17:25:13Z",
@@ -2538,8 +3253,8 @@
    "score": 20.3,
    "preco_sol": 4.295e-08,
    "liq_usd": 13038.32,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T16:50:31Z",
@@ -2549,8 +3264,8 @@
    "score": 29.5,
    "preco_sol": 7.059e-08,
    "liq_usd": 17092.89,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T16:45:16Z",
@@ -2571,8 +3286,8 @@
    "score": 74.8,
    "preco_sol": 9.228e-08,
    "liq_usd": 4254.43,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T16:20:20Z",
@@ -2626,8 +3341,8 @@
    "score": 79.8,
    "preco_sol": 2.32e-07,
    "liq_usd": 7435.93,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T15:10:07Z",
@@ -2637,8 +3352,8 @@
    "score": 59.7,
    "preco_sol": 2.565e-07,
    "liq_usd": 7597.96,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T14:35:06Z",
@@ -2670,8 +3385,8 @@
    "score": 85.6,
    "preco_sol": 9.759e-07,
    "liq_usd": 15505.63,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T13:00:07Z",
@@ -2692,8 +3407,8 @@
    "score": 20.7,
    "preco_sol": 9.362e-07,
    "liq_usd": 15578.87,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T12:10:10Z",
@@ -2725,8 +3440,8 @@
    "score": 67.6,
    "preco_sol": 2.61e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T11:20:07Z",
@@ -2747,8 +3462,8 @@
    "score": 32.5,
    "preco_sol": 6.418e-08,
    "liq_usd": 3069.13,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T10:40:08Z",
@@ -2758,8 +3473,8 @@
    "score": 57.3,
    "preco_sol": 4.229e-07,
    "liq_usd": 9303.4,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T10:35:06Z",
@@ -2802,8 +3517,8 @@
    "score": 64.4,
    "preco_sol": 2.324e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T09:55:07Z",
@@ -2824,8 +3539,8 @@
    "score": 20.3,
    "preco_sol": 9.355e-07,
    "liq_usd": 14422.72,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T08:25:07Z",
@@ -2835,8 +3550,8 @@
    "score": 64.9,
    "preco_sol": 8.275e-07,
    "liq_usd": 14044.18,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T07:55:08Z",
@@ -2857,8 +3572,8 @@
    "score": 52.6,
    "preco_sol": 3.378e-07,
    "liq_usd": 8526.0,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T07:15:06Z",
@@ -2868,8 +3583,8 @@
    "score": 56.5,
    "preco_sol": 4.691e-07,
    "liq_usd": 9687.37,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T06:45:06Z",
@@ -2879,8 +3594,8 @@
    "score": 8.0,
    "preco_sol": 4.754e-08,
    "liq_usd": 14270.83,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T06:40:06Z",
@@ -2890,8 +3605,8 @@
    "score": 70.5,
    "preco_sol": 1.739e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T06:10:06Z",
@@ -2901,8 +3616,8 @@
    "score": 63.1,
    "preco_sol": 6.79e-08,
    "liq_usd": 3315.26,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T06:00:09Z",
@@ -2956,8 +3671,8 @@
    "score": 53.5,
    "preco_sol": 1.209e-06,
    "liq_usd": 16823.76,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T04:55:06Z",
@@ -2967,8 +3682,8 @@
    "score": 58.0,
    "preco_sol": 3.172e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T04:20:12Z",
@@ -2978,8 +3693,8 @@
    "score": 58.3,
    "preco_sol": 4.816e-07,
    "liq_usd": 10612.69,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T04:20:10Z",
@@ -3000,8 +3715,8 @@
    "score": 34.0,
    "preco_sol": 1.461e-05,
    "liq_usd": 60936.96,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T04:10:16Z",
@@ -3033,8 +3748,8 @@
    "score": 53.3,
    "preco_sol": 2.206e-05,
    "liq_usd": 75136.89,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T03:10:08Z",
@@ -3044,8 +3759,8 @@
    "score": 68.3,
    "preco_sol": 0.3448,
    "liq_usd": 10957.08,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T03:00:07Z",
@@ -3055,8 +3770,8 @@
    "score": 68.3,
    "preco_sol": 1.137e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T02:45:09Z",
@@ -3066,8 +3781,8 @@
    "score": 54.7,
    "preco_sol": 3.241e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T02:35:07Z",
@@ -3077,8 +3792,8 @@
    "score": 31.2,
    "preco_sol": 7.63e-06,
    "liq_usd": 43632.16,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T02:30:07Z",
@@ -3088,8 +3803,8 @@
    "score": 68.3,
    "preco_sol": 1.042e-06,
    "liq_usd": 15666.2,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T02:25:10Z",
@@ -3110,8 +3825,8 @@
    "score": 38.0,
    "preco_sol": 3.799e-07,
    "liq_usd": 8629.42,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-09T13:41:26Z"
   },
   {
    "avaliado_utc": "2026-12-06T02:10:07Z",
@@ -3143,8 +3858,8 @@
    "score": 57.1,
    "preco_sol": 4.108e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T00:55:07Z",
@@ -3154,8 +3869,8 @@
    "score": 22.7,
    "preco_sol": 9.15e-08,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T00:50:07Z",
@@ -3198,8 +3913,8 @@
    "score": 69.5,
    "preco_sol": 7.509e-08,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-06T00:00:13Z",
@@ -3264,8 +3979,8 @@
    "score": 31.6,
    "preco_sol": 7.072e-06,
    "liq_usd": 39740.72,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-05T22:50:09Z",
@@ -3286,8 +4001,8 @@
    "score": 9.8,
    "preco_sol": 1.682e-10,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-05T22:10:07Z",
@@ -3308,8 +4023,8 @@
    "score": 45.1,
    "preco_sol": 0.005812,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-05T21:40:15Z",
@@ -3374,8 +4089,8 @@
    "score": 62.2,
    "preco_sol": 5.775e-08,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-05T20:50:07Z",
@@ -3418,8 +4133,8 @@
    "score": 55.7,
    "preco_sol": 1.338e-07,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   },
   {
    "avaliado_utc": "2026-12-05T19:40:07Z",
@@ -3451,8 +4166,8 @@
    "score": 36.9,
    "preco_sol": 5.594e-06,
    "liq_usd": 35050.48,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-10T01:41:51Z"
   }
  ]
 }
