@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-12T01:56:25Z",
+ "gerado_utc": "2026-12-12T04:01:11Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -14,36 +14,146 @@
   ]
  },
  "totais": {
+  "alto": {
+   "previsoes": 402,
+   "colapso_72h": 58,
+   "sobreviveu_72h": 0,
+   "indefinido": 89,
+   "aguardando": 255
+  },
+  "medio": {
+   "previsoes": 57,
+   "colapso_72h": 17,
+   "sobreviveu_72h": 0,
+   "indefinido": 12,
+   "aguardando": 28
+  },
+  "critico": {
+   "previsoes": 57,
+   "colapso_72h": 9,
+   "sobreviveu_72h": 0,
+   "indefinido": 10,
+   "aguardando": 38
+  },
   "baixo": {
    "previsoes": 85,
    "colapso_72h": 14,
    "sobreviveu_72h": 0,
    "indefinido": 19,
    "aguardando": 52
-  },
-  "alto": {
-   "previsoes": 395,
-   "colapso_72h": 58,
-   "sobreviveu_72h": 0,
-   "indefinido": 89,
-   "aguardando": 248
-  },
-  "medio": {
-   "previsoes": 56,
-   "colapso_72h": 17,
-   "sobreviveu_72h": 0,
-   "indefinido": 12,
-   "aguardando": 27
-  },
-  "critico": {
-   "previsoes": 55,
-   "colapso_72h": 9,
-   "sobreviveu_72h": 0,
-   "indefinido": 10,
-   "aguardando": 36
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-12T03:55:07Z",
+   "simbolo": "TRUMPMAS",
+   "mint": "A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump",
+   "nivel": "alto",
+   "score": 41.6,
+   "preco_sol": 4.349e-06,
+   "liq_usd": 31917.89,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T03:45:25Z",
+   "simbolo": "MoonPepe",
+   "mint": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+   "nivel": "medio",
+   "score": 37.3,
+   "preco_sol": 1.232e-05,
+   "liq_usd": 54421.22,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T03:45:12Z",
+   "simbolo": "Gomer",
+   "mint": "VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump",
+   "nivel": "critico",
+   "score": 80.0,
+   "preco_sol": 2.871e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T03:35:08Z",
+   "simbolo": "Pedo",
+   "mint": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+   "nivel": "alto",
+   "score": 66.6,
+   "preco_sol": 5.158e-08,
+   "liq_usd": 3473.1,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T03:20:08Z",
+   "simbolo": "doge64",
+   "mint": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump",
+   "nivel": "alto",
+   "score": 61.9,
+   "preco_sol": 1.386e-06,
+   "liq_usd": 17582.75,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T02:55:48Z",
+   "simbolo": "TRUMP",
+   "mint": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump",
+   "nivel": "critico",
+   "score": 81.2,
+   "preco_sol": 6.529e-08,
+   "liq_usd": 3210.41,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T02:30:07Z",
+   "simbolo": "NEURABOTS",
+   "mint": "2xtqYnLwCdzdd7SeYjeHVJZ5z6qWFdBQKQ1i8M2ypump",
+   "nivel": "alto",
+   "score": 58.1,
+   "preco_sol": 5.487e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T02:25:06Z",
+   "simbolo": "TRUMPMAS",
+   "mint": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump",
+   "nivel": "alto",
+   "score": 33.1,
+   "preco_sol": 2.616e-06,
+   "liq_usd": 24329.71,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T02:15:47Z",
+   "simbolo": "RIPP",
+   "mint": "HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump",
+   "nivel": "alto",
+   "score": 58.9,
+   "preco_sol": 3.302e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-12T02:10:08Z",
+   "simbolo": "CLAVICULAR",
+   "mint": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump",
+   "nivel": "alto",
+   "score": 40.6,
+   "preco_sol": 3.665e-06,
+   "liq_usd": 29257.75,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-12T01:45:09Z",
    "simbolo": "Calypsius",
