@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-20T01:59:36Z",
+ "gerado_utc": "2026-12-20T06:14:07Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,19 +19,19 @@
   }
  },
  "totais": {
+  "baixo": {
+   "previsoes": 130,
+   "colapso_72h": 30,
+   "sobreviveu_72h": 3,
+   "indefinido": 94,
+   "aguardando": 3
+  },
   "medio": {
    "previsoes": 99,
    "colapso_72h": 44,
    "sobreviveu_72h": 0,
    "indefinido": 54,
    "aguardando": 1
-  },
-  "baixo": {
-   "previsoes": 129,
-   "colapso_72h": 30,
-   "sobreviveu_72h": 3,
-   "indefinido": 94,
-   "aguardando": 2
   },
   "alto": {
    "previsoes": 686,
@@ -49,6 +49,17 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-20T04:02:16Z",
+   "simbolo": "DOGEMAS",
+   "mint": "6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump",
+   "nivel": "baixo",
+   "score": 29.8,
+   "preco_sol": 4.594e-06,
+   "liq_usd": 32727.45,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-19T23:53:44Z",
    "simbolo": "BOOBILLIONS",
