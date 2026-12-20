@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-20T06:14:07Z",
+ "gerado_utc": "2026-12-20T12:14:12Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -20,18 +20,18 @@
  },
  "totais": {
   "baixo": {
-   "previsoes": 130,
+   "previsoes": 131,
    "colapso_72h": 30,
    "sobreviveu_72h": 3,
    "indefinido": 94,
-   "aguardando": 3
+   "aguardando": 4
   },
   "medio": {
-   "previsoes": 99,
+   "previsoes": 100,
    "colapso_72h": 44,
    "sobreviveu_72h": 0,
    "indefinido": 54,
-   "aguardando": 1
+   "aguardando": 2
   },
   "alto": {
    "previsoes": 686,
@@ -49,6 +49,28 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-20T08:58:10Z",
+   "simbolo": "2INSTAR",
+   "mint": "94TQETpvpNXNst4wZoVnfFRQuvq9i33GPvuv7fwZpump",
+   "nivel": "baixo",
+   "score": 24.3,
+   "preco_sol": 3.062e-06,
+   "liq_usd": 27108.06,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-20T08:07:50Z",
+   "simbolo": "DECLAUDE",
+   "mint": "5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump",
+   "nivel": "medio",
+   "score": 33.7,
+   "preco_sol": 1.503e-06,
+   "liq_usd": 18637.16,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-20T04:02:16Z",
    "simbolo": "DOGEMAS",
