@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-21T02:27:56Z",
+ "gerado_utc": "2026-12-21T06:11:39Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -20,11 +20,11 @@
  },
  "totais": {
   "medio": {
-   "previsoes": 104,
+   "previsoes": 106,
    "colapso_72h": 44,
    "sobreviveu_72h": 0,
    "indefinido": 54,
-   "aguardando": 6
+   "aguardando": 8
   },
   "alto": {
    "previsoes": 689,
@@ -49,6 +49,28 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-21T03:53:02Z",
+   "simbolo": "SPEPE",
+   "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+   "nivel": "medio",
+   "score": 41.1,
+   "preco_sol": 5.577e-06,
+   "liq_usd": 35917.47,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-21T03:22:52Z",
+   "simbolo": "MYSANTA",
+   "mint": "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump",
+   "nivel": "medio",
+   "score": 30.8,
+   "preco_sol": 3.271e-06,
+   "liq_usd": 27341.82,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-21T01:14:36Z",
    "simbolo": "ROBO",
