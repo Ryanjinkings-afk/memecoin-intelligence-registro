@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-20T18:11:30Z",
+ "gerado_utc": "2026-12-21T00:11:52Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,6 +19,20 @@
   }
  },
  "totais": {
+  "alto": {
+   "previsoes": 689,
+   "colapso_72h": 175,
+   "sobreviveu_72h": 13,
+   "indefinido": 498,
+   "aguardando": 3
+  },
+  "medio": {
+   "previsoes": 103,
+   "colapso_72h": 44,
+   "sobreviveu_72h": 0,
+   "indefinido": 54,
+   "aguardando": 5
+  },
   "critico": {
    "previsoes": 98,
    "colapso_72h": 29,
@@ -26,29 +40,59 @@
    "indefinido": 65,
    "aguardando": 1
   },
-  "alto": {
-   "previsoes": 688,
-   "colapso_72h": 175,
-   "sobreviveu_72h": 13,
-   "indefinido": 498,
-   "aguardando": 2
-  },
   "baixo": {
    "previsoes": 133,
    "colapso_72h": 30,
    "sobreviveu_72h": 3,
    "indefinido": 95,
    "aguardando": 5
-  },
-  "medio": {
-   "previsoes": 100,
-   "colapso_72h": 44,
-   "sobreviveu_72h": 0,
-   "indefinido": 54,
-   "aguardando": 2
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-20T23:43:57Z",
+   "simbolo": "PRIME",
+   "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+   "nivel": "alto",
+   "score": 75.6,
+   "preco_sol": 1.51e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-20T23:33:53Z",
+   "simbolo": "SANTAMUSK",
+   "mint": "EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump",
+   "nivel": "medio",
+   "score": 37.5,
+   "preco_sol": 1.916e-08,
+   "liq_usd": 1143.97,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-20T23:27:42Z",
+   "simbolo": "BANTHROPIC",
+   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+   "nivel": "medio",
+   "score": 31.7,
+   "preco_sol": 4.572e-06,
+   "liq_usd": 32285.86,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-20T23:12:24Z",
+   "simbolo": "SANTADOGE",
+   "mint": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump",
+   "nivel": "medio",
+   "score": 30.9,
+   "preco_sol": 3.954e-06,
+   "liq_usd": 30006.99,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-20T18:11:12Z",
    "simbolo": "SLOP",
