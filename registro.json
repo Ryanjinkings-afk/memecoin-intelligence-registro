@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-22T03:56:55Z",
+ "gerado_utc": "2026-12-22T08:11:10Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -20,11 +20,18 @@
  },
  "totais": {
   "alto": {
-   "previsoes": 703,
+   "previsoes": 708,
    "colapso_72h": 175,
    "sobreviveu_72h": 13,
    "indefinido": 498,
-   "aguardando": 17
+   "aguardando": 22
+  },
+  "critico": {
+   "previsoes": 101,
+   "colapso_72h": 29,
+   "sobreviveu_72h": 3,
+   "indefinido": 65,
+   "aguardando": 4
   },
   "medio": {
    "previsoes": 113,
@@ -39,16 +46,75 @@
    "sobreviveu_72h": 3,
    "indefinido": 95,
    "aguardando": 10
-  },
-  "critico": {
-   "previsoes": 100,
-   "colapso_72h": 29,
-   "sobreviveu_72h": 3,
-   "indefinido": 65,
-   "aguardando": 3
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-22T06:40:38Z",
+   "simbolo": "PQANET",
+   "mint": "9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump",
+   "nivel": "alto",
+   "score": 58.1,
+   "preco_sol": 1.855e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-22T06:33:29Z",
+   "simbolo": "Tide",
+   "mint": "46pVDLnzU3AjwEEiq4rRHnuLpKGutcrjM4WzxjNypump",
+   "nivel": "alto",
+   "score": 65.8,
+   "preco_sol": 2.042e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-22T06:05:55Z",
+   "simbolo": "TRIMMY",
+   "mint": "7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump",
+   "nivel": "critico",
+   "score": 83.7,
+   "preco_sol": 2.418e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-22T05:55:54Z",
+   "simbolo": "GOAT",
+   "mint": "7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump",
+   "nivel": "alto",
+   "score": 65.7,
+   "preco_sol": 1.767e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-22T04:36:15Z",
+   "simbolo": "HHH",
+   "mint": "8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump",
+   "nivel": "alto",
+   "score": 65.6,
+   "preco_sol": 1.293e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-22T04:05:53Z",
+   "simbolo": "PUMPFOLIO",
+   "mint": "7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump",
+   "nivel": "alto",
+   "score": 59.8,
+   "preco_sol": 4.065e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-22T03:55:54Z",
    "simbolo": "InferX",
