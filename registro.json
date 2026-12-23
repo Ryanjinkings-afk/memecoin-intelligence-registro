@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-23T02:11:55Z",
+ "gerado_utc": "2026-12-23T03:57:05Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,36 +19,124 @@
   }
  },
  "totais": {
+  "critico": {
+   "previsoes": 108,
+   "colapso_72h": 29,
+   "sobreviveu_72h": 3,
+   "indefinido": 65,
+   "aguardando": 11
+  },
   "baixo": {
-   "previsoes": 153,
-   "colapso_72h": 30,
+   "previsoes": 154,
+   "colapso_72h": 31,
    "sobreviveu_72h": 3,
    "indefinido": 95,
    "aguardando": 25
   },
   "medio": {
-   "previsoes": 124,
-   "colapso_72h": 44,
+   "previsoes": 125,
+   "colapso_72h": 45,
    "sobreviveu_72h": 0,
    "indefinido": 54,
    "aguardando": 26
   },
   "alto": {
-   "previsoes": 740,
+   "previsoes": 745,
    "colapso_72h": 175,
    "sobreviveu_72h": 13,
    "indefinido": 498,
-   "aguardando": 54
-  },
-  "critico": {
-   "previsoes": 107,
-   "colapso_72h": 29,
-   "sobreviveu_72h": 3,
-   "indefinido": 65,
-   "aguardando": 10
+   "aguardando": 59
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-23T03:55:58Z",
+   "simbolo": "SHIBMAS",
+   "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+   "nivel": "critico",
+   "score": 89.8,
+   "preco_sol": 3.49e-07,
+   "liq_usd": 8139.3,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T03:46:04Z",
+   "simbolo": "BTCC",
+   "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
+   "nivel": "baixo",
+   "score": 26.7,
+   "preco_sol": 2.035e-06,
+   "liq_usd": 21057.87,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T03:45:35Z",
+   "simbolo": "ZEPE",
+   "mint": "AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump",
+   "nivel": "medio",
+   "score": 34.9,
+   "preco_sol": 3.717e-06,
+   "liq_usd": 29749.42,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T03:23:03Z",
+   "simbolo": "Pnut",
+   "mint": "HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump",
+   "nivel": "alto",
+   "score": 68.9,
+   "preco_sol": 3.954e-07,
+   "liq_usd": 8824.01,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T03:11:15Z",
+   "simbolo": "BENNY",
+   "mint": "HJ4kNPYFxJ6tBTKSzNB53HGUFmkbWBWvdycnNgNWpump",
+   "nivel": "alto",
+   "score": 70.5,
+   "preco_sol": 5.613e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T02:36:00Z",
+   "simbolo": "BORO",
+   "mint": "CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump",
+   "nivel": "alto",
+   "score": 62.2,
+   "preco_sol": 1.17e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T02:30:57Z",
+   "simbolo": "ZECVIRUS",
+   "mint": "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump",
+   "nivel": "alto",
+   "score": 65.7,
+   "preco_sol": 1.668e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-23T02:20:44Z",
+   "simbolo": "zANT",
+   "mint": "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump",
+   "nivel": "alto",
+   "score": 44.6,
+   "preco_sol": 2.757e-06,
+   "liq_usd": 25466.44,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-23T02:00:36Z",
    "simbolo": "ZECC",
@@ -1300,8 +1388,8 @@
    "score": 31.7,
    "preco_sol": 3.245e-06,
    "liq_usd": 27997.89,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-23T03:42:03Z"
   },
   {
    "avaliado_utc": "2026-12-19T21:48:40Z",
@@ -1311,8 +1399,8 @@
    "score": 28.0,
    "preco_sol": 1.989e-06,
    "liq_usd": 22014.66,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "colapso_72h",
+   "desfecho_utc": "2026-12-23T03:42:03Z"
   },
   {
    "avaliado_utc": "2026-12-16T03:20:08Z",
