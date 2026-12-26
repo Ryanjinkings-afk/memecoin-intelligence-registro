@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-26T08:11:49Z",
+ "gerado_utc": "2026-12-26T14:11:54Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -20,11 +20,18 @@
  },
  "totais": {
   "baixo": {
-   "previsoes": 192,
+   "previsoes": 194,
    "colapso_72h": 36,
    "sobreviveu_72h": 3,
    "indefinido": 106,
-   "aguardando": 47
+   "aguardando": 49
+  },
+  "medio": {
+   "previsoes": 142,
+   "colapso_72h": 61,
+   "sobreviveu_72h": 1,
+   "indefinido": 59,
+   "aguardando": 21
   },
   "critico": {
    "previsoes": 117,
@@ -32,13 +39,6 @@
    "sobreviveu_72h": 3,
    "indefinido": 69,
    "aguardando": 15
-  },
-  "medio": {
-   "previsoes": 140,
-   "colapso_72h": 61,
-   "sobreviveu_72h": 1,
-   "indefinido": 59,
-   "aguardando": 19
   },
   "alto": {
    "previsoes": 829,
@@ -49,6 +49,50 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-26T11:35:44Z",
+   "simbolo": "ZEAL",
+   "mint": "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump",
+   "nivel": "baixo",
+   "score": 17.7,
+   "preco_sol": 1.312e-06,
+   "liq_usd": 17369.11,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-26T09:55:36Z",
+   "simbolo": "zMeme",
+   "mint": "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump",
+   "nivel": "baixo",
+   "score": 18.5,
+   "preco_sol": 1.31e-06,
+   "liq_usd": 17122.35,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-26T09:20:38Z",
+   "simbolo": "ZEAL",
+   "mint": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
+   "nivel": "medio",
+   "score": 35.0,
+   "preco_sol": 1.996e-08,
+   "liq_usd": 1247.94,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-26T08:50:37Z",
+   "simbolo": "zMeme",
+   "mint": "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump",
+   "nivel": "medio",
+   "score": 30.0,
+   "preco_sol": 1.396e-06,
+   "liq_usd": 18109.32,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-26T07:15:38Z",
    "simbolo": "ZEAL",
