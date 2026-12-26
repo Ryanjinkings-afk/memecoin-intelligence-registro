@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-24T14:11:59Z",
+ "gerado_utc": "2026-12-26T02:04:37Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,36 +19,223 @@
   }
  },
  "totais": {
+  "baixo": {
+   "previsoes": 189,
+   "colapso_72h": 32,
+   "sobreviveu_72h": 3,
+   "indefinido": 97,
+   "aguardando": 57
+  },
   "alto": {
-   "previsoes": 814,
+   "previsoes": 824,
    "colapso_72h": 175,
    "sobreviveu_72h": 13,
    "indefinido": 500,
-   "aguardando": 126
-  },
-  "baixo": {
-   "previsoes": 184,
-   "colapso_72h": 32,
-   "sobreviveu_72h": 3,
-   "indefinido": 96,
-   "aguardando": 53
-  },
-  "medio": {
-   "previsoes": 137,
-   "colapso_72h": 51,
-   "sobreviveu_72h": 1,
-   "indefinido": 54,
-   "aguardando": 31
+   "aguardando": 136
   },
   "critico": {
-   "previsoes": 115,
+   "previsoes": 116,
    "colapso_72h": 29,
    "sobreviveu_72h": 3,
    "indefinido": 66,
-   "aguardando": 17
+   "aguardando": 18
+  },
+  "medio": {
+   "previsoes": 138,
+   "colapso_72h": 51,
+   "sobreviveu_72h": 1,
+   "indefinido": 54,
+   "aguardando": 32
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-24T18:26:18Z",
+   "simbolo": "XMASS",
+   "mint": "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump",
+   "nivel": "baixo",
+   "score": 24.3,
+   "preco_sol": 1.663e-06,
+   "liq_usd": 20034.65,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T18:12:35Z",
+   "simbolo": "PR",
+   "mint": "3YPW1FMgpCaZM7iJnPCJaNZs5PemsJ771MZmFToLpump",
+   "nivel": "alto",
+   "score": 63.3,
+   "preco_sol": 1.331e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T18:10:30Z",
+   "simbolo": "RUDOLPH",
+   "mint": "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump",
+   "nivel": "baixo",
+   "score": 26.6,
+   "preco_sol": 1.921e-06,
+   "liq_usd": 21664.33,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T18:00:48Z",
+   "simbolo": "SJESUS",
+   "mint": "EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump",
+   "nivel": "baixo",
+   "score": 20.8,
+   "preco_sol": 1.474e-06,
+   "liq_usd": 19014.43,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T18:00:15Z",
+   "simbolo": "STRKCAT",
+   "mint": "4YMcgmc2oFX62jDxDEhiPwhNjGCFrv4cWpB87AEcpump",
+   "nivel": "baixo",
+   "score": 9.8,
+   "preco_sol": 6.508e-05,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T17:52:48Z",
+   "simbolo": "RIFFLE",
+   "mint": "CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump",
+   "nivel": "alto",
+   "score": 60.1,
+   "preco_sol": 2.005e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T17:52:17Z",
+   "simbolo": "SWARM",
+   "mint": "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump",
+   "nivel": "alto",
+   "score": 58.8,
+   "preco_sol": 2.336e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T17:29:06Z",
+   "simbolo": "KITTY",
+   "mint": "4ufhX8MGHKxVNZnuieVMMePhsRW3AcjzryQgS43Ypump",
+   "nivel": "alto",
+   "score": 59.9,
+   "preco_sol": 1.039e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T17:06:06Z",
+   "simbolo": "Breastmas",
+   "mint": "25YvoqZBwCrHc93mac7RjRJW8NJ8W23PGCFaHiGTpump",
+   "nivel": "critico",
+   "score": 83.2,
+   "preco_sol": 1.438e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T16:25:45Z",
+   "simbolo": "Niche",
+   "mint": "BempRejQAcQPzpn9KwNAsEaVuaBMg2YjU64aHKyWpump",
+   "nivel": "alto",
+   "score": 57.8,
+   "preco_sol": 1.691e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T16:16:09Z",
+   "simbolo": "XMASMOON",
+   "mint": "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump",
+   "nivel": "baixo",
+   "score": 24.2,
+   "preco_sol": 2.348e-06,
+   "liq_usd": 24570.69,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T15:25:45Z",
+   "simbolo": "Thicken",
+   "mint": "3seGCzTt24bEcHLY2cYbyxN588TTKt4dry9DZCeTpump",
+   "nivel": "alto",
+   "score": 62.2,
+   "preco_sol": 1.114e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T15:20:30Z",
+   "simbolo": "PUDGE",
+   "mint": "UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump",
+   "nivel": "medio",
+   "score": 38.2,
+   "preco_sol": 6.683e-07,
+   "liq_usd": 12414.26,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T15:18:17Z",
+   "simbolo": "blizzy",
+   "mint": "29AHnY67G7qoxo6uLA6YJ4XZ5NELX7HnfSt4yQWqpump",
+   "nivel": "alto",
+   "score": 60.1,
+   "preco_sol": 9.455e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T15:17:11Z",
+   "simbolo": "ELF",
+   "mint": "CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump",
+   "nivel": "alto",
+   "score": 79.7,
+   "preco_sol": 3.289e-08,
+   "liq_usd": 1936.13,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T15:06:38Z",
+   "simbolo": "USEFUL",
+   "mint": "6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump",
+   "nivel": "alto",
+   "score": 69.5,
+   "preco_sol": 3.171e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-24T14:20:40Z",
+   "simbolo": "MACHINE",
+   "mint": "FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump",
+   "nivel": "alto",
+   "score": 62.1,
+   "preco_sol": 2.167e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-24T13:38:27Z",
    "simbolo": "STABLEHOUSE",
@@ -2642,8 +2829,8 @@
    "score": 15.8,
    "preco_sol": 1.923e-10,
    "liq_usd": null,
-   "desfecho": null,
-   "desfecho_utc": null
+   "desfecho": "indefinido",
+   "desfecho_utc": "2026-12-24T15:41:31Z"
   },
   {
    "avaliado_utc": "2026-12-20T08:58:10Z",
