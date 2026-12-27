@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-27T08:12:02Z",
+ "gerado_utc": "2026-12-27T14:12:01Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,19 +19,26 @@
   }
  },
  "totais": {
-  "baixo": {
-   "previsoes": 202,
-   "colapso_72h": 47,
-   "sobreviveu_72h": 3,
-   "indefinido": 115,
-   "aguardando": 37
-  },
   "alto": {
-   "previsoes": 847,
+   "previsoes": 852,
    "colapso_72h": 205,
    "sobreviveu_72h": 19,
    "indefinido": 554,
-   "aguardando": 69
+   "aguardando": 74
+  },
+  "baixo": {
+   "previsoes": 204,
+   "colapso_72h": 47,
+   "sobreviveu_72h": 3,
+   "indefinido": 115,
+   "aguardando": 39
+  },
+  "critico": {
+   "previsoes": 130,
+   "colapso_72h": 31,
+   "sobreviveu_72h": 4,
+   "indefinido": 74,
+   "aguardando": 21
   },
   "medio": {
    "previsoes": 152,
@@ -39,16 +46,97 @@
    "sobreviveu_72h": 1,
    "indefinido": 62,
    "aguardando": 21
-  },
-  "critico": {
-   "previsoes": 129,
-   "colapso_72h": 31,
-   "sobreviveu_72h": 4,
-   "indefinido": 74,
-   "aguardando": 20
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-27T13:46:23Z",
+   "simbolo": "Duo",
+   "mint": "BroqA7zzPKQFiG3wh8pPCsZXQRkYpk6P8ZfYzdL4pump",
+   "nivel": "alto",
+   "score": 59.0,
+   "preco_sol": 7.559e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T13:45:41Z",
+   "simbolo": "LAYER",
+   "mint": "Hg4NzTEBjSbgAA8R8uhRwVuAfnTGxQuNRheseMgpump",
+   "nivel": "alto",
+   "score": 57.0,
+   "preco_sol": 1.757e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T11:50:31Z",
+   "simbolo": "HEDWIG",
+   "mint": "8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump",
+   "nivel": "baixo",
+   "score": 11.1,
+   "preco_sol": 0.006586,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T11:05:38Z",
+   "simbolo": "CIRCUIT",
+   "mint": "2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump",
+   "nivel": "alto",
+   "score": 57.2,
+   "preco_sol": 1.179e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T11:00:42Z",
+   "simbolo": "BITCOIN",
+   "mint": "5ykyahv26wFp8y4f7xWvXUaK1wX97cLVEFyJuoWJpump",
+   "nivel": "baixo",
+   "score": 28.3,
+   "preco_sol": 3.747e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T10:25:34Z",
+   "simbolo": "APPBACK",
+   "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump",
+   "nivel": "alto",
+   "score": 57.4,
+   "preco_sol": 6.898e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T09:37:05Z",
+   "simbolo": "FLYWHEEL",
+   "mint": "EpBNS9X4VcXnn5utkfW7RuMqCBDrY4cahsWkc4eppump",
+   "nivel": "critico",
+   "score": 90.0,
+   "preco_sol": 1.69e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T09:15:51Z",
+   "simbolo": "LEGS",
+   "mint": "Ey7ifgRa7LRCsw6ndTgE6B9Z5ceSrp155X8UfzbEpump",
+   "nivel": "alto",
+   "score": 57.9,
+   "preco_sol": 2.879e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-27T05:35:30Z",
    "simbolo": "BABYGROK",
