@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-27T03:58:27Z",
+ "gerado_utc": "2026-12-27T08:12:02Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,36 +19,91 @@
   }
  },
  "totais": {
-  "critico": {
-   "previsoes": 128,
-   "colapso_72h": 31,
-   "sobreviveu_72h": 4,
-   "indefinido": 74,
-   "aguardando": 19
-  },
-  "medio": {
-   "previsoes": 151,
-   "colapso_72h": 68,
-   "sobreviveu_72h": 1,
-   "indefinido": 62,
-   "aguardando": 20
-  },
-  "alto": {
-   "previsoes": 845,
-   "colapso_72h": 205,
-   "sobreviveu_72h": 19,
-   "indefinido": 554,
-   "aguardando": 67
-  },
   "baixo": {
-   "previsoes": 201,
+   "previsoes": 202,
    "colapso_72h": 47,
    "sobreviveu_72h": 3,
    "indefinido": 115,
-   "aguardando": 36
+   "aguardando": 37
+  },
+  "alto": {
+   "previsoes": 847,
+   "colapso_72h": 205,
+   "sobreviveu_72h": 19,
+   "indefinido": 554,
+   "aguardando": 69
+  },
+  "medio": {
+   "previsoes": 152,
+   "colapso_72h": 68,
+   "sobreviveu_72h": 1,
+   "indefinido": 62,
+   "aguardando": 21
+  },
+  "critico": {
+   "previsoes": 129,
+   "colapso_72h": 31,
+   "sobreviveu_72h": 4,
+   "indefinido": 74,
+   "aguardando": 20
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-27T05:35:30Z",
+   "simbolo": "BABYGROK",
+   "mint": "EazPeRMzT4fTu5nN6doXHqY8G26ayeQmfGd8GrC7pump",
+   "nivel": "baixo",
+   "score": 21.9,
+   "preco_sol": 1.228e-06,
+   "liq_usd": 16803.58,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T04:51:30Z",
+   "simbolo": "QGLOW",
+   "mint": "5upB9avRKrQdmXYgyTfmwQo9v1ShMzGkZQyRmUtTpump",
+   "nivel": "alto",
+   "score": 62.3,
+   "preco_sol": 1.451e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T04:25:31Z",
+   "simbolo": "BUNKER",
+   "mint": "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump",
+   "nivel": "medio",
+   "score": 33.5,
+   "preco_sol": 3.351e-06,
+   "liq_usd": 28031.95,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T04:13:18Z",
+   "simbolo": "PEPE++",
+   "mint": "81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump",
+   "nivel": "alto",
+   "score": 38.6,
+   "preco_sol": 3.149e-06,
+   "liq_usd": 27760.26,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-27T04:12:32Z",
+   "simbolo": "Rogalik",
+   "mint": "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump",
+   "nivel": "critico",
+   "score": 88.1,
+   "preco_sol": 1.023e-06,
+   "liq_usd": 15468.45,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-27T03:55:33Z",
    "simbolo": "ROLLY",
