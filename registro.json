@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-29T00:12:29Z",
+ "gerado_utc": "2026-12-29T02:12:55Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,19 +19,26 @@
   }
  },
  "totais": {
-  "medio": {
-   "previsoes": 159,
-   "colapso_72h": 73,
-   "sobreviveu_72h": 1,
-   "indefinido": 64,
-   "aguardando": 21
-  },
   "alto": {
-   "previsoes": 878,
+   "previsoes": 881,
    "colapso_72h": 210,
    "sobreviveu_72h": 21,
    "indefinido": 589,
-   "aguardando": 58
+   "aguardando": 61
+  },
+  "baixo": {
+   "previsoes": 213,
+   "colapso_72h": 50,
+   "sobreviveu_72h": 4,
+   "indefinido": 133,
+   "aguardando": 26
+  },
+  "medio": {
+   "previsoes": 160,
+   "colapso_72h": 73,
+   "sobreviveu_72h": 1,
+   "indefinido": 64,
+   "aguardando": 22
   },
   "critico": {
    "previsoes": 139,
@@ -39,16 +46,75 @@
    "sobreviveu_72h": 4,
    "indefinido": 79,
    "aguardando": 24
-  },
-  "baixo": {
-   "previsoes": 211,
-   "colapso_72h": 50,
-   "sobreviveu_72h": 4,
-   "indefinido": 133,
-   "aguardando": 24
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-29T02:00:43Z",
+   "simbolo": "CAMEO",
+   "mint": "3kgSRZzF4Mfv71QM1RoQ2CMCvBryEv8BYCe9yhaJpump",
+   "nivel": "alto",
+   "score": 60.7,
+   "preco_sol": 2.914e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-29T01:40:16Z",
+   "simbolo": "ONE",
+   "mint": "CNf9262VovHeLNfgpwUSE19367vuxnbKZLGFBoHfpump",
+   "nivel": "alto",
+   "score": 51.5,
+   "preco_sol": 2.317e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-29T01:25:16Z",
+   "simbolo": "WINU",
+   "mint": "Fys8m6TBGBtAAi4BEt57CNMNEeWxEiNNXJAtkH89pump",
+   "nivel": "baixo",
+   "score": 25.6,
+   "preco_sol": 1.528e-06,
+   "liq_usd": 19000.94,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-29T01:01:18Z",
+   "simbolo": "BERTCOIN",
+   "mint": "3C8UW8bKui6pvow7k62e1BDVeSmTPpq39nue5okvpump",
+   "nivel": "baixo",
+   "score": 14.0,
+   "preco_sol": 1.071e-09,
+   "liq_usd": 18565.28,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-29T00:25:17Z",
+   "simbolo": "SUCHIR",
+   "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+   "nivel": "alto",
+   "score": 79.6,
+   "preco_sol": 1.07e-06,
+   "liq_usd": 15998.1,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-29T00:13:19Z",
+   "simbolo": "AGI2027",
+   "mint": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump",
+   "nivel": "medio",
+   "score": 36.0,
+   "preco_sol": 3.542e-06,
+   "liq_usd": 29564.23,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-28T18:00:26Z",
    "simbolo": "WAR",
