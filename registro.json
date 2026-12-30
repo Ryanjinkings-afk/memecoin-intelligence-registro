@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-30T08:11:53Z",
+ "gerado_utc": "2026-12-30T14:17:19Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,19 +19,19 @@
   }
  },
  "totais": {
-  "critico": {
-   "previsoes": 148,
-   "colapso_72h": 37,
-   "sobreviveu_72h": 5,
-   "indefinido": 80,
-   "aguardando": 26
-  },
   "alto": {
-   "previsoes": 919,
+   "previsoes": 922,
    "colapso_72h": 211,
    "sobreviveu_72h": 21,
    "indefinido": 600,
-   "aguardando": 87
+   "aguardando": 90
+  },
+  "critico": {
+   "previsoes": 151,
+   "colapso_72h": 37,
+   "sobreviveu_72h": 5,
+   "indefinido": 80,
+   "aguardando": 29
   },
   "baixo": {
    "previsoes": 226,
@@ -49,6 +49,72 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2026-12-30T13:45:58Z",
+   "simbolo": "STOCKS",
+   "mint": "6bpShPaq1KK4eQh5nwhBcq9dB1k5CTmPhUkeZFrApump",
+   "nivel": "alto",
+   "score": 60.8,
+   "preco_sol": 9.997e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-30T13:20:44Z",
+   "simbolo": "Graveyard",
+   "mint": "VEwDrPgckR5zjtf6MFzivrKexMED7cEUtuth2S6pump",
+   "nivel": "alto",
+   "score": 76.9,
+   "preco_sol": 1.995e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-30T13:06:03Z",
+   "simbolo": "Grolar",
+   "mint": "HWrPSgKayVSYPD6oJMSQjTnXwwG1YDFrPiu16qfnpump",
+   "nivel": "critico",
+   "score": 82.2,
+   "preco_sol": 9.479e-07,
+   "liq_usd": 14891.53,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-30T13:05:07Z",
+   "simbolo": "ALTANNAR",
+   "mint": "J4CtARARVFrGiFLp6tVDLJNwAE3DEaeZSbxEgbZ8pump",
+   "nivel": "critico",
+   "score": 89.0,
+   "preco_sol": 1.003e-06,
+   "liq_usd": 15226.54,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-30T08:30:07Z",
+   "simbolo": "PERMA",
+   "mint": "3SN4WNZpvir4jSEXu3vJcgvwFDvRCRRnKvZxaYqipump",
+   "nivel": "critico",
+   "score": 80.0,
+   "preco_sol": 1.327e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-30T08:17:05Z",
+   "simbolo": "MM",
+   "mint": "HKs5jHYyjDejdkt9G539hhdJCb6NPN4Ve5GRVHnMpump",
+   "nivel": "alto",
+   "score": 60.1,
+   "preco_sol": 2.724e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-30T08:10:03Z",
    "simbolo": "USEDGTR",
