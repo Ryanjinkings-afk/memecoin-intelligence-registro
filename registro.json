@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2026-12-31T20:11:32Z",
+ "gerado_utc": "2027-01-01T02:11:27Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -20,11 +20,25 @@
  },
  "totais": {
   "alto": {
-   "previsoes": 941,
+   "previsoes": 945,
    "colapso_72h": 219,
    "sobreviveu_72h": 22,
    "indefinido": 631,
-   "aguardando": 69
+   "aguardando": 73
+  },
+  "critico": {
+   "previsoes": 153,
+   "colapso_72h": 42,
+   "sobreviveu_72h": 5,
+   "indefinido": 88,
+   "aguardando": 18
+  },
+  "baixo": {
+   "previsoes": 228,
+   "colapso_72h": 61,
+   "sobreviveu_72h": 4,
+   "indefinido": 141,
+   "aguardando": 22
   },
   "medio": {
    "previsoes": 169,
@@ -32,23 +46,75 @@
    "sobreviveu_72h": 1,
    "indefinido": 72,
    "aguardando": 11
-  },
-  "baixo": {
-   "previsoes": 227,
-   "colapso_72h": 61,
-   "sobreviveu_72h": 4,
-   "indefinido": 141,
-   "aguardando": 21
-  },
-  "critico": {
-   "previsoes": 152,
-   "colapso_72h": 42,
-   "sobreviveu_72h": 5,
-   "indefinido": 88,
-   "aguardando": 17
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2027-01-01T02:00:44Z",
+   "simbolo": "RN",
+   "mint": "AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump",
+   "nivel": "alto",
+   "score": 59.8,
+   "preco_sol": 3.034e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2027-01-01T00:29:53Z",
+   "simbolo": "GMP",
+   "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
+   "nivel": "alto",
+   "score": 78.4,
+   "preco_sol": 8.536e-07,
+   "liq_usd": 13754.82,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-31T23:50:36Z",
+   "simbolo": "SHORT",
+   "mint": "HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump",
+   "nivel": "alto",
+   "score": 60.1,
+   "preco_sol": 2.836e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-31T23:04:51Z",
+   "simbolo": "2027",
+   "mint": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump",
+   "nivel": "alto",
+   "score": 78.9,
+   "preco_sol": 1.117e-06,
+   "liq_usd": 16255.97,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-31T22:09:52Z",
+   "simbolo": "FRONTIERRSI",
+   "mint": "G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump",
+   "nivel": "critico",
+   "score": 89.3,
+   "preco_sol": 1.394e-06,
+   "liq_usd": 18387.3,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2026-12-31T21:14:53Z",
+   "simbolo": "inBRC",
+   "mint": "P26io37Xxh1kDjGXKpcU67e3c6ZECKS21bWoeMNpump",
+   "nivel": "baixo",
+   "score": 17.7,
+   "preco_sol": 3.9e-10,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2026-12-31T18:50:45Z",
    "simbolo": "LUMI",
