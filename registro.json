@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_utc": "2027-01-02T11:01:52Z",
+ "gerado_utc": "2027-01-02T14:11:27Z",
  "aviso": "Registro de um piloto. Desfecho operacional, não prova de golpe. Limiares em Hipótese. Não é recomendação de compra, venda ou investimento.",
  "regra": {
   "espera_h": 72,
@@ -19,26 +19,26 @@
   }
  },
  "totais": {
-  "critico": {
-   "previsoes": 171,
-   "colapso_72h": 44,
-   "sobreviveu_72h": 5,
-   "indefinido": 92,
-   "aguardando": 30
-  },
   "alto": {
-   "previsoes": 991,
+   "previsoes": 993,
    "colapso_72h": 226,
    "sobreviveu_72h": 25,
    "indefinido": 647,
-   "aguardando": 93
+   "aguardando": 95
   },
   "baixo": {
-   "previsoes": 233,
+   "previsoes": 234,
    "colapso_72h": 69,
    "sobreviveu_72h": 6,
    "indefinido": 146,
-   "aguardando": 12
+   "aguardando": 13
+  },
+  "critico": {
+   "previsoes": 173,
+   "colapso_72h": 44,
+   "sobreviveu_72h": 5,
+   "indefinido": 92,
+   "aguardando": 32
   },
   "medio": {
    "previsoes": 176,
@@ -49,6 +49,61 @@
   }
  },
  "previsoes": [
+  {
+   "avaliado_utc": "2027-01-02T14:09:15Z",
+   "simbolo": "code",
+   "mint": "BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump",
+   "nivel": "alto",
+   "score": 79.4,
+   "preco_sol": 1.082e-06,
+   "liq_usd": 15241.04,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2027-01-02T13:39:15Z",
+   "simbolo": "SHEAF",
+   "mint": "Ghv5oENktRkD2fwvFXBCFKLM66RKxRL2f7GJoRfJpump",
+   "nivel": "alto",
+   "score": 55.2,
+   "preco_sol": 5.686e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2027-01-02T13:29:19Z",
+   "simbolo": "XGames",
+   "mint": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+   "nivel": "baixo",
+   "score": 16.4,
+   "preco_sol": 1.378e-07,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2027-01-02T13:14:15Z",
+   "simbolo": "SHARPS",
+   "mint": "5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump",
+   "nivel": "critico",
+   "score": 82.6,
+   "preco_sol": 2.855e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
+  {
+   "avaliado_utc": "2027-01-02T12:49:14Z",
+   "simbolo": "ARCADO",
+   "mint": "DxP6tHTS4FnZiPMFZH635cBWmbCcn7vQBH2HJGtCpump",
+   "nivel": "critico",
+   "score": 86.6,
+   "preco_sol": 4.095e-08,
+   "liq_usd": null,
+   "desfecho": null,
+   "desfecho_utc": null
+  },
   {
    "avaliado_utc": "2027-01-02T10:54:16Z",
    "simbolo": "SliTaz",
